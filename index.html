@@ -10,7 +10,7 @@
     <meta name="description" content="結婚式を創るのはヒト。 ふたりの理想の結婚式を一緒に創ってくれる ヒトから探しませんか。" />
 
     <!-- ogp -->
-    <meta property="og:url" content="" />
+    <meta property="og:url" content="https://kanalogo.sakura.ne.jp/planner/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="ブライダルプランナーのポータル" />
     <meta property="og:description" content="結婚式を創るのはヒト。 ふたりの理想の結婚式を一緒に創ってくれる ヒトから探しませんか。" />
@@ -21,7 +21,7 @@
     <meta name="twitter:description" content="結婚式を創るのはヒト。 ふたりの理想の結婚式を一緒に創ってくれる ヒトから探しませんか。" />
 
     <!-- favicon -->
-    <link rel="icon" href="./assets/img/favicon.ico" type="image/svg+xml" />
+    <link rel="icon" href="./assets/img/favicon.ico" type="image/x-icon" />
     <!-- <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" sizes="180x180">
 	  <link rel="icon" href="./assets/img/android-icon.png" sizes="192x192"> -->
 
@@ -49,30 +49,30 @@
 			<div class="p-header__inner">
         <div class="p-header__item --d-active">
           <button class="p-drawer__icon">
-            <div class="p-drawer__icon--bar"></div>
-            <div class="p-drawer__icon--bar"></div>
-            <div class="p-drawer__icon--bar"></div>
+            <span class="p-drawer__icon--bar"></span>
+            <span class="p-drawer__icon--bar"></span>
+            <span class="p-drawer__icon--bar"></span>
           </button>
         </div><!-- /.p-header__item -->
 				<div class="p-header__nav">
-					<a href="">
+					<a href="#">
           <div class="p-header__item">
             
-            <div class="p-header__icon"><img src="./assets/img/emojione-monotone_japanese-symbol-for-beginner.svg" alt="">
+            <div class="p-header__icon"><img src="./assets/img/emojione-monotone_japanese-symbol-for-beginner.svg" aria-hidden="true" alt="ヘッダーアイコンの画像" loading="lazy" width="35" height="35" >
             </div><!-- /.p-header__icon -->
             <p class="p-header__link">初めて<br> ご利用の方へ</p><!-- /.p-header__link -->
           </div>
         </a>
-        <a href="">
+        <a href="#">
           <div class="p-header__item">
-            <div class="p-header__icon"><img src="./assets/img/simple-line-icons_login.svg" alt="">
+            <div class="p-header__icon"><img src="./assets/img/simple-line-icons_login.svg" aria-hidden="true" alt="ヘッダーアイコンの画像" loading="lazy" width="35" height="35" >
             </div><!-- /.p-header__icon -->
             <p class="p-header__link">ログイン</p><!-- /.p-header__link -->
           </div>
         </a>
-        <a href="">
+        <a href="#">
           <div class="p-header__item">
-            <div class="p-header__icon"><img src="./assets/img/ant-design_heart-filled.svg" alt="">
+            <div class="p-header__icon"><img src="./assets/img/ant-design_heart-filled.svg" aria-hidden="true" alt="ヘッダーアイコンの画像" loading="lazy" width="40" height="40" >
             </div><!-- /.p-header__icon -->
             <p class="p-header__link">お気に入り<br>
               レポート</p><!-- /.p-header__link -->
@@ -86,9 +86,9 @@
     <div class="p-main-bg"></div><!-- /.p-main-bg -->
 	
 		
-		<div class="p-drawer">
+		<div class="p-drawer" id="plan-modal" role="dialog" aria-modal="true" aria-labelledby="plan-modal-title" hidden>
 			<div class="p-drawer__body">
-        <div class="p-drawer__logo"><a href="#top"><img src="./assets/img/logo.svg" alt=""></a></div><!-- /.p-drawer__logo -->
+        <div class="p-drawer__logo"><a href="#top"><img src="./assets/img/logo.svg" alt="ロゴ画像" aria-hidden="true" loading="lazy" width="229" height="119" ></a></div><!-- /.p-drawer__logo -->
 
         <div class="p-drawer__top">
         <div class="p-drawer__left">
@@ -97,13 +97,13 @@
 					<li><a href="">シンデレラレポ</a></li>
 					<li><a href="">お気に入りレポート</a></li>
 				</ul>
-				<a href="" class="p-drawer__btn">ログイン</a>
+				<a href="#" class="p-drawer__btn">ログイン</a>
       </div><!-- /.p-drawer___left -->
       <div class="p-drawer__right">
 				<ul class="p-drawer__list">
-					<li><a href="">初めてご利用される方へ</a></li>
-					<li><a href="">よくあるご質問</a></li>
-					<li><a href="">お問い合わせ</a></li>
+					<li><a href="#">初めてご利用される方へ</a></li>
+					<li><a href="#">よくあるご質問</a></li>
+					<li><a href="#">お問い合わせ</a></li>
 				</ul>
 			
       </div><!-- /.p-drawer___left -->
@@ -111,9 +111,9 @@
 
     <div class="p-drawer__policy">
       <ul class="p-drawer__link">
-        <li><a href="">運営会社</a></li>
-        <li><a href="">プライバシーポリシー</a></li>
-        <li><a href="">利用規約</a></li>
+        <li><a href="#">運営会社</a></li>
+        <li><a href="#">プライバシーポリシー</a></li>
+        <li><a href="#">利用規約</a></li>
       </ul><!-- /.p-drawer__link -->
     </div><!-- /.p-drawer__policy -->
 			</div>
@@ -122,16 +122,16 @@
     <div class="p-plan__modal">
       <div class="p-plan__modal-container">
         <ul class="p-plan__modal-left">
-          <li><a href="">北海道・東北 (15)</a></li>
-          <li><a href="">関東・甲信越 (35)</a></li>
-          <li><a href="">北陸・東海 (25)</a></li>
-          <li><a href="">関西・中国 (18)</a></li>
+          <li><a href="#">北海道・東北 (15)</a></li>
+          <li><a href="#">関東・甲信越 (35)</a></li>
+          <li><a href="#">北陸・東海 (25)</a></li>
+          <li><a href="#">関西・中国 (18)</a></li>
         </ul><!-- /.p-plan__modal-left -->
 
         <ul class="p-plan__modal-right">
-          <li><a href="">四国・九州 (16)</a></li>
-          <li><a href="">沖縄 (19)</a></li>
-          <li><a href="">海外 (10)</a></li>
+          <li><a href="#">四国・九州 (16)</a></li>
+          <li><a href="#">沖縄 (19)</a></li>
+          <li><a href="#">海外 (10)</a></li>
         </ul><!-- /.p-plan__modal-left -->
       </div><!-- /.p-plan__modal-container -->
     </div><!-- /.p-plan__modal -->
@@ -139,16 +139,16 @@
     <div class="p-area__modal">
       <div class="p-area__modal-container">
         <ul class="p-area__modal-left">
-          <li><img src="./assets/img/wedding-3.jpg" alt="" class="p-area__modal-image"><p class="p-area__txt">国内挙式・披露宴</p></li>
-          <li><img src="./assets/img/report-2.jpg" alt="" class="p-area__modal-image"><p class="p-area__txt">海外ウェディング</p></li>
-          <li><img src="./assets/img/report-5.jpg" alt="" class="p-area__modal-image"><p class="p-area__txt">フォトウェディング</p></li>
+          <li><img src="./assets/img/wedding-3.jpg" alt="モーダルの画像" class="p-area__modal-image" loading="lazy" width="305" height="202" ><p class="p-area__txt">国内挙式・披露宴</p></li>
+          <li><img src="./assets/img/report-2.jpg" alt="モーダルの画像2" class="p-area__modal-image" loading="lazy" width="125" height="125" ><p class="p-area__txt">海外ウェディング</p></li>
+          <li><img src="./assets/img/report-5.jpg" alt="モーダルの画像3" class="p-area__modal-image" loading="lazy" width="125" height="125" ><p class="p-area__txt">フォトウェディング</p></li>
           
         </ul><!-- /.p-plan__modal-left -->
 
         <ul class="p-area__modal-right">
-          <li><img src="./assets/img/photo-2.jpg" alt="" class="p-area__modal-image"><p class="p-area__txt">家族・少人数 <br>
+          <li><img src="./assets/img/photo-2.jpg" alt="モーダルの画像4" class="p-area__modal-image" loading="lazy" width="260" height="260" ><p class="p-area__txt">家族・少人数 <br>
             ウェディング</p></li>
-          <li><img src="./assets/img/photo-1.jpg" alt="" class="p-area__modal-image"><p class="p-area__txt">リゾート・ビーチ <br>
+          <li><img src="./assets/img/photo-1.jpg" alt="モーダルの画像5" class="p-area__modal-image" loading="lazy" width="260" height="260" ><p class="p-area__txt">リゾート・ビーチ <br>
             アウトドア <br>
             ウェディング</p></li>
         </ul><!-- /.p-plan__modal-left -->
@@ -168,7 +168,7 @@
               <p class="p-mv__title">始める結婚式</p><!-- /.p-mv__title -->
             </div><!-- /.p-mv__text-wrap -->
             <div class="p-mv__logo">
-              <img src="./assets/img/logo.svg" alt="">
+              <img src="./assets/img/logo.svg" aria-hidden="true" alt="ロゴ画像" loading="lazy" width="229" height="119" >
             </div><!-- /.p-mv__logo -->
           </div><!-- /.p-mv__inner -->
         </div><!-- /.p-mv__container -->
@@ -202,9 +202,9 @@
               <div class="swiper-wrapper recent-top__swiper-wrapper">
                 <div class="swiper-slide recent-top__swiper-slide">
                   <div class="c-planner__item">
-                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="15" height="14" ></div><!-- /.c-plnner__icon -->
                     <div class="c-planner__image">
-                      <img src="./assets/img/rank-7.jpg" alt="">
+                      <img src="./assets/img/rank-7.jpg" alt="ランキングのカード" loading="lazy" width="142" height="160" >
                     </div><!-- /.c-planner__image -->
                     <div class="c-planner__text-wrap">
                       <p class="c-planner__name">佐々木 結</p><!-- /.c-planner__name -->
@@ -234,9 +234,9 @@
 
                 <div class="swiper-slide recent-top__swiper-slide">
                   <div class="c-planner__item">
-                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="15" height="14" ></div><!-- /.c-plnner__icon -->
                     <div class="c-planner__image">
-                      <img src="./assets/img/planner-2.jpg" alt="">
+                      <img src="./assets/img/planner-2.jpg" alt="ランキングのカード2" loading="lazy" width="158" height="160" >
                     </div><!-- /.c-planner__image -->
                     <div class="c-planner__text-wrap">
                       <p class="c-planner__name">鈴木 直子</p><!-- /.c-planner__name -->
@@ -266,9 +266,9 @@
 
                 <div class="swiper-slide recent-top__swiper-slide">
                   <div class="c-planner__item">
-                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="15" height="14" ></div><!-- /.c-plnner__icon -->
                     <div class="c-planner__image">
-                      <img src="./assets/img/planner-1.jpg" alt="">
+                      <img src="./assets/img/planner-1.jpg" alt="ランキングのカード3" loading="lazy" width="68" height="65" >
                     </div><!-- /.c-planner__image -->
                     <div class="c-planner__text-wrap">
                       <p class="c-planner__name">加藤美玲</p><!-- /.c-planner__name -->
@@ -298,9 +298,9 @@
 
                 <div class="swiper-slide recent-top__swiper-slide">
                   <div class="c-planner__item">
-                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="15" height="14" ></div><!-- /.c-plnner__icon -->
                     <div class="c-planner__image">
-                      <img src="./assets/img/rank-7.jpg" alt="">
+                      <img src="./assets/img/rank-7.jpg" alt="ランキングのカード4" loading="lazy" width="142" height="160" >
                     </div><!-- /.c-planner__image -->
                     <div class="c-planner__text-wrap">
                       <p class="c-planner__name">佐々木 結</p><!-- /.c-planner__name -->
@@ -330,9 +330,9 @@
 
                 <div class="swiper-slide recent-top__swiper-slide">
                   <div class="c-planner__item">
-                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-plnner__icon"><img src="./assets/img/star.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="15" height="14" ></div><!-- /.c-plnner__icon -->
                     <div class="c-planner__image">
-                      <img src="./assets/img/planner-2.jpg" alt="">
+                      <img src="./assets/img/planner-2.jpg" alt="ランキングのカード5" loading="lazy" width="158" height="160" >
                     </div><!-- /.c-planner__image -->
                     <div class="c-planner__text-wrap">
                       <p class="c-planner__name">鈴木 直子</p><!-- /.c-planner__name -->
@@ -370,7 +370,7 @@
 
       <div class="l-recent-bottom">
 
-      <p class="c-heading-l2"><span>Report</span> <span class="c-heading__ja">レポート</span></p><!-- /.c-heading-l2 -->
+      <h3 class="c-heading-l2"><span>Report</span> <span class="c-heading__ja">レポート</span></h3><!-- /.c-heading-l2 -->
 
       <div class="l-swiper__wrap">
         <div class="recent-bottom__swiper-container">
@@ -379,9 +379,9 @@
             
                 <div class="swiper-slide recent-bottom__swiper-slide">
                   <div class="c-report__item">
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-report__image">
-                      <img src="./assets/img/report-3.jpg" alt="">
+                      <img src="./assets/img/report-3.jpg" alt="レポートのカード" loading="lazy" width="125" height="125" >
                     </div><!-- /.c-planner__image -->
                    
                     <div class="c-report__text-wrap">
@@ -414,9 +414,9 @@
 
                 <div class="swiper-slide recent-bottom__swiper-slide">
                   <div class="c-report__item">
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg"aria-hidden="true"  alt="カードのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-report__image">
-                      <img src="./assets/img/new-2.jpg" alt="">
+                      <img src="./assets/img/new-2.jpg" alt="レポートのカード2" loading="lazy" width="305" height="202" >
                     </div><!-- /.c-planner__image -->
                    
                     <div class="c-report__text-wrap">
@@ -448,9 +448,9 @@
 
                 <div class="swiper-slide recent-bottom__swiper-slide">
                   <div class="c-report__item">
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-report__image">
-                      <img src="./assets/img/report-5.jpg" alt="">
+                      <img src="./assets/img/report-5.jpg" alt="レポートのカード3" loading="lazy" width="125" height="125" >
                     </div><!-- /.c-planner__image -->
                    
                     <div class="c-report__text-wrap">
@@ -482,9 +482,9 @@
 
                 <div class="swiper-slide recent-bottom__swiper-slide">
                   <div class="c-report__item">
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-report__image">
-                      <img src="./assets/img/new-3.jpg" alt="">
+                      <img src="./assets/img/new-3.jpg" alt="レポートのカード4" loading="lazy" width="305" height="202" >
                     </div><!-- /.c-planner__image -->
                    
                     <div class="c-report__text-wrap">
@@ -517,9 +517,9 @@
 
                 <div class="swiper-slide recent-bottom__swiper-slide">
                   <div class="c-report__item">
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true" alt="カードのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-report__image">
-                      <img src="./assets/img/report-7.png" alt="">
+                      <img src="./assets/img/report-7.png" alt="レポートのカード5" loading="lazy" width="260" height="184" >
                     </div><!-- /.c-planner__image -->
                    
                     <div class="c-report__text-wrap">
@@ -568,7 +568,7 @@
           <h2 class="c-heading-l1"> <span>What’s Best Planner ?</span><span class="c-head__ja">ベストプランナーとは</span></h2><!-- /.c-heading-l1 -->
 
           <div class="l-best-planner__container">
-            <div class="p-best-planner__bg"><img src="./assets/img/logo_bg.png" alt=""></div><!-- /.p-best-planner__bg -->
+            <div class="p-best-planner__bg"><img src="./assets/img/logo_bg.png" alt="ベストプランナーの背景画像" loading="lazy" width="1047" height="565" ></div><!-- /.p-best-planner__bg -->
 
             <h3 class="p-best-planner__title animated__slideShow">
               <span>結</span> 婚式を創るのはヒト。<br>
@@ -605,28 +605,28 @@
                 <div class="swiper best-planner__swiper">
                   <div class="swiper-wrapper best-planner__swiper-wrapper">
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-2.jpg" alt="">
+                      <img src="./assets/img/planner-2.jpg" alt="ベストプランナーの画像" loading="lazy" width="158" height="160" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-1.jpg" alt="">
+                      <img src="./assets/img/planner-1.jpg" alt="ベストプランナーの画像2" loading="lazy" width="68" height="65" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/rank-3.jpg" alt="">
+                      <img src="./assets/img/rank-3.jpg" alt="ベストプランナーの画像3" loading="lazy" width="68" height="65" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-5.jpg" alt="">
+                      <img src="./assets/img/planner-5.jpg" alt="ベストプランナーの画像4" loading="lazy" width="235" height="235" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-6.jpg" alt="">
+                      <img src="./assets/img/planner-6.jpg" alt="ベストプランナーの画像5" loading="lazy" width="235" height="235" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-2.jpg" alt="">
+                      <img src="./assets/img/planner-2.jpg" alt="ベストプランナーの画像6" loading="lazy" width="158" height="160" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/planner-1.jpg" alt="">
+                      <img src="./assets/img/planner-1.jpg" alt="ベストプランナーの画像7" loading="lazy" width="68" height="65" >
                     </div>
                     <div class="swiper-slide best-planner__swiper-slide">
-                      <img src="./assets/img/rank-3.jpg" alt="">
+                      <img src="./assets/img/rank-3.jpg" alt="ベストプランナーの画像8" loading="lazy" width="68" height="65" >
                     </div>
                   </div>
                 </div>
@@ -646,56 +646,56 @@
           <div class="l-reccomend__container">
             <div class="c-reccomend__item  --pink">
                <div class="c-reccomend__image">
-                <img src="./assets/img/new-4.jpg" alt="">
+                <img src="./assets/img/new-4.jpg" alt="おすすめのプランのカード画像" loading="lazy" width="270" height="202" >
               </div><!-- /.c-planner__image -->
               <div class="c-reccomend__text-wrap">
                 <p class="c-reccomend__text">国内 <br>
                   挙式・披露宴</p><!-- /.c-reccomend__text -->
-                  <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt=""></div>
+                  <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt="カードの矢印アイコン" loading="lazy" width="46" height="6" ></div>
               </div><!-- /.c-planner__text-wrap -->
             </div><!-- /.c-planner-item -->
 
             <div class="c-reccomend__item --blue">
               <div class="c-reccomend__image">
-               <img src="./assets/img/report-2.jpg" alt="">
+               <img src="./assets/img/report-2.jpg" alt="おすすめのプランのカード画像2" loading="lazy" width="125" height="125" >
              </div><!-- /.c-planner__image -->
              <div class="c-reccomend__text-wrap">
                <p class="c-reccomend__text">国内 <br>
                  挙式・披露宴</p><!-- /.c-reccomend__text -->
-                 <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt=""></div>
+                 <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt="カードの矢印アイコン" loading="lazy" width="46" height="6" ></div>
              </div><!-- /.c-planner__text-wrap -->
            </div><!-- /.c-planner-item -->
 
            <div class="c-reccomend__item --orange">
             <div class="c-reccomend__image">
-             <img src="./assets/img/report-3.jpg" alt="">
+             <img src="./assets/img/report-3.jpg" alt="おすすめのプランのカード画像3" loading="lazy" width="125" height="125" >
            </div><!-- /.c-planner__image -->
            <div class="c-reccomend__text-wrap">
              <p class="c-reccomend__text">国内 <br>
                挙式・披露宴</p><!-- /.c-reccomend__text -->
-               <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt=""></div>
+               <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt="カードの矢印アイコン" loading="lazy" width="46" height="6" ></div>
            </div><!-- /.c-planner__text-wrap -->
          </div><!-- /.c-planner-item -->
 
          <div class="c-reccomend__item --bage">
           <div class="c-reccomend__image">
-           <img src="./assets/img/report-4.jpg" alt="">
+           <img src="./assets/img/report-4.jpg" alt="おすすめのプランのカード画像4">
          </div><!-- /.c-planner__image -->
          <div class="c-reccomend__text-wrap">
            <p class="c-reccomend__text">国内 <br>
              挙式・披露宴</p><!-- /.c-reccomend__text -->
-             <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt=""></div>
+             <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt="カードの矢印アイコン" loading="lazy" width="46" height="6" ></div>
          </div><!-- /.c-planner__text-wrap -->
        </div><!-- /.c-planner-item -->
 
        <div class="c-reccomend__item --green">
         <div class="c-reccomend__image">
-         <img src="./assets/img/report-5.jpg" alt="">
+         <img src="./assets/img/report-5.jpg" alt="おすすめのプランのカード画像5" loading="lazy" width="125" height="125" >
        </div><!-- /.c-planner__image -->
        <div class="c-reccomend__text-wrap">
          <p class="c-reccomend__text">国内 <br>
            挙式・披露宴</p><!-- /.c-reccomend__text -->
-           <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" alt=""></div>
+           <div class="c-reccomend__arrow"><img src="./assets/img/arrow.svg" aria-hidden="true" alt="カードの矢印アイコン" loading="lazy" width="46" height="6" ></div>
        </div><!-- /.c-planner__text-wrap -->
      </div><!-- /.c-planner-item -->
           </div><!-- / -->
@@ -708,7 +708,7 @@
 
         <h2 class="c-heading-l1"><span>Populer Reports</span><span class="c-head__ja">人気のウェディングレポート</span></h2><!-- /.c-heading-l1 -->
         <div class="l-inner l-inner__narrow">
-         <p class="c-heading-l2 --mt64"><span> Ranking</span> <span class="c-heading__ja">人気レポートランキング</span></p><!-- /.c-heading-l2 -->
+         <h3 class="c-heading-l2 --mt64"><span> Ranking</span> <span class="c-heading__ja">人気レポートランキング</span></h3><!-- /.c-heading-l2 -->
         
         
          
@@ -718,10 +718,10 @@
                 <div class="swiper-slide popular__swiper-slide ">
                   <div class="c-popular__card">
                     <p class="c-voice__flag --lf-2"><span>No.</span>01</p><!-- /.c-voice__flag -->
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true"alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-popular__card-top">
                       <div class="c-popular__card-image">
-                        <img src="./assets/img/rank-1.jpg" alt="">
+                        <img src="./assets/img/rank-1.jpg" alt="人気レポートのカード画像" loading="lazy" width="540" height="294" >
                       </div><!-- / -->
                       <div class="c-popular__card-textWrap">
                         <h3 class="c-popular__card-copy">ペットと一緒に思い出の石垣島で叶えるウェディング</h3><!-- /.c-card__coopy -->
@@ -751,7 +751,7 @@
                           レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。</p><!-- / -->
                         <div class="c-poplar__card-list">
                           <div class="c-small__container">
-                            <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
+                            <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt="人気レポートのカードの人物画像" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                             <div class="c-small__text-wrap">
                               <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                               <p class="c-small__name">鈴木 咲</p><!-- /.p-small__name -->
@@ -769,10 +769,10 @@
                 <div class="swiper-slide popular__swiper-slide">
                   <div class="c-popular__card">
                     <p class="c-voice__flag --lf-2"><span>No.</span>02</p><!-- /.c-voice__flag -->
-                    <div class="c-report__icon"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                    <div class="c-report__icon"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                     <div class="c-popular__card-top">
                       <div class="c-popular__card-image">
-                        <img src="./assets/img/report-6.jpg" alt="">
+                        <img src="./assets/img/report-6.jpg" alt="人気レポートのカード画像2" loading="lazy" width="236" height="226" >
                       </div><!-- / -->
                       <div class="c-popular__card-textWrap">
                         <h3 class="c-popular__card-copy">大好きなペットと一緒に <br>
@@ -803,7 +803,7 @@
                           レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。</p><!-- / -->
                         <div class="c-poplar__card-list">
                           <div class="c-small__container">
-                            <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
+                            <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt="人気レポートのカードの人物画像2" loading="lazy" width="158" height="160" ></div><!-- /.p-small__image -->
                             <div class="c-small__text-wrap">
                               <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                               <p class="c-small__name">鈴木 直子</p><!-- /.p-small__name -->
@@ -821,10 +821,10 @@
                    <div class="swiper-slide popular__swiper-slide">
                     <div class="c-popular__card">
                       <p class="c-voice__flag --lf-2"><span>No.</span>03</p><!-- /.c-voice__flag -->
-                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                       <div class="c-popular__card-top">
                         <div class="c-popular__card-image">
-                          <img src="./assets/img/card-7.jpg" alt="">
+                          <img src="./assets/img/card-7.jpg" alt="人気レポートのカード画像3" loading="lazy" width="236" height="226" >
                         </div><!-- / -->
                         <div class="c-popular__card-textWrap">
                           <h3 class="c-popular__card-copy">最高のロケーションで <br>
@@ -855,7 +855,7 @@
                             レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。レポート本文が入ります。</p><!-- / -->
                           <div class="c-poplar__card-list">
                             <div class="c-small__container">
-                              <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt=""></div><!-- /.p-small__image -->
+                              <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt="ランキングの画像" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                               <div class="c-small__text-wrap">
                                 <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                                 <p class="c-small__name">加藤 結</p><!-- /.p-small__name -->
@@ -881,6 +881,9 @@
          <button class="c-main__btn"><a href="">人気レポートランキングをもっとみる</a></button><!-- /.c-main__btn -->
          </div>
 
+         <!-- プラン別人気レポートのセクション
+           -->
+
          <div class="p-plan__section">
           <p class="c-heading-l2 --mt64"> <span>Reports By Plan</span> <span class="c-heading__ja">プラン別人気レポート</span></p><!-- /.c-heading-l2 -->
 
@@ -892,8 +895,8 @@
                 <div class="c-plan__card">
                   
                     <div class="c-plan__card-image">
-                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                      <img src="./assets/img/wedding-1.jpg" alt="">
+                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                      <img src="./assets/img/wedding-1.jpg" alt="プラン別人気レポート" loading="lazy" width="302" height="202" >
                     </div><!-- / -->
                     <div class="c-plan__card-textWrap">
                       <h3 class="c-plan__card-copy">100名のゲストに囲まれた <br>
@@ -915,7 +918,7 @@
                       </div><!-- /.c-planner__bottom-wrap -->
 
                       <div class="c-small__container">
-                        <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt="プラン別人気レポートのカードの人物画像" loading="lazy" width="158" height="160" ></div><!-- /.p-small__image -->
                         <div class="c-small__text-wrap">
                           <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                           <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -933,8 +936,8 @@
                   <div class="c-plan__card">
                   
                     <div class="c-plan__card-image">
-                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                      <img src="./assets/img/wedding-2.jpg" alt="">
+                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                      <img src="./assets/img/wedding-2.jpg" alt="プラン別人気レポート2" loading="lazy" width="305" height="202" >
                     </div><!-- / -->
                     <div class="c-plan__card-textWrap">
                       <h3 class="c-plan__card-copy">ふたりの地元の豊川稲荷でフォトウェディング</h3><!-- /.c-card__coopy -->
@@ -955,7 +958,7 @@
                       </div><!-- /.c-planner__bottom-wrap -->
 
                       <div class="c-small__container">
-                        <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt="プラン別人気レポートのカードの人物画像2" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                         <div class="c-small__text-wrap">
                           <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                           <p class="c-small__name">佐々木 結</p><!-- /.p-small__name -->
@@ -973,8 +976,8 @@
                   <div class="c-plan__card">
                   
                     <div class="c-plan__card-image">
-                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                      <img src="./assets/img/wedding-3.jpg" alt="">
+                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                      <img src="./assets/img/wedding-3.jpg" alt="プラン別人気レポート3" loading="lazy" width="305" height="202" >
                     </div><!-- / -->
                     <div class="c-plan__card-textWrap">
                       <h3 class="c-plan__card-copy">唯一無二の水中ウェディング <br>
@@ -996,7 +999,7 @@
                       </div><!-- /.c-planner__bottom-wrap -->
 
                       <div class="c-small__container">
-                        <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt="プラン別人気レポートのカードの人物画像3" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                         <div class="c-small__text-wrap">
                           <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                           <p class="c-small__name">鈴木 咲</p><!-- /.p-small__name -->
@@ -1015,7 +1018,7 @@
                 もっとみる</a></button><!-- /.c-main__btn -->
           </div><!-- /.p-plan__block -->
 
-          <p class="c-heading-l2 --mt64"><span>Reports By Plan</span> <span class="c-heading__ja">プラン別人気レポート</span></p><!-- /.c-heading-l2 -->
+          <h2 class="c-heading-l2 --mt64"><span>Reports By Plan</span> <span class="c-heading__ja">プラン別人気レポート</span></h2><!-- /.c-heading-l2 -->
 
           <div class="l-plan__swipe-container">
 
@@ -1025,8 +1028,8 @@
                   <div class="swiper-slide plan__swipe__swiper-slide">
                     <div class="c-plan__card">
                        <div class="c-plan__card-image">
-                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                        <img src="./assets/img/wedding-3.jpg" alt="">
+                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                        <img src="./assets/img/wedding-3.jpg" alt="プラン別人気レポートの画像" loading="lazy" width="305" height="202" >
                       </div><!-- / -->
                       <div class="c-plan__card-textWrap">
                         <h3 class="c-plan__card-copy">唯一無二の水中ウェディング <br>
@@ -1048,7 +1051,7 @@
                         </div><!-- /.c-planner__bottom-wrap -->
   
                         <div class="c-small__container">
-                          <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt=""></div><!-- /.p-small__image -->
+                          <div class="c-small__image"><img src="./assets/img/rank-3.jpg" alt="プラン別人気レポートの人物画像" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                           <div class="c-small__text-wrap">
                             <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                             <p class="c-small__name">鈴木 咲</p><!-- /.p-small__name -->
@@ -1063,8 +1066,8 @@
                   <div class="swiper-slide plan__swipe__swiper-slide">
                     <div class="c-plan__card">
                        <div class="c-plan__card-image">
-                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                        <img src="./assets/img/wedding-2.jpg" alt="">
+                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                        <img src="./assets/img/wedding-2.jpg" alt="プラン別人気レポートの画像" loading="lazy" width="305" height="202" >
                       </div><!-- / -->
                       <div class="c-plan__card-textWrap">
                         <h3 class="c-plan__card-copy">ふたりの地元の豊川稲荷でフォトウェディング</h3><!-- /.c-card__coopy -->
@@ -1085,7 +1088,7 @@
                         </div><!-- /.c-planner__bottom-wrap -->
   
                         <div class="c-small__container">
-                          <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
+                          <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt="プラン別人気レポートの人物画像" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                           <div class="c-small__text-wrap">
                             <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                             <p class="c-small__name">佐々木 結</p><!-- /.p-small__name -->
@@ -1100,8 +1103,8 @@
                   <div class="swiper-slide plan__swipe__swiper-slide">
                     <div class="c-plan__card">
                      <div class="c-plan__card-image">
-                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                        <img src="./assets/img/wedding-1.jpg" alt="">
+                      <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                        <img src="./assets/img/wedding-1.jpg" alt="プラン別人気レポートの画像" loading="lazy" width="302" height="202" >
                       </div><!-- / -->
                       <div class="c-plan__card-textWrap">
                         <h3 class="c-plan__card-copy">100名のゲストに囲まれた <br>
@@ -1123,7 +1126,7 @@
                         </div><!-- /.c-planner__bottom-wrap -->
   
                         <div class="c-small__container">
-                          <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
+                          <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt="プラン別人気レポートの人物画像" loading="lazy" width="158" height="160" ></div><!-- /.p-small__image -->
                           <div class="c-small__text-wrap">
                             <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                             <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1138,8 +1141,8 @@
                   <div class="swiper-slide plan__swipe__swiper-slide">
                     <div class="c-plan__card">
                        <div class="c-plan__card-image">
-                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                        <img src="./assets/img/new-1.jpg" alt="">
+                        <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg"aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                        <img src="./assets/img/new-1.jpg" alt="プラン別人気レポートの画像" loading="lazy" width="302" height="202" >
                       </div><!-- / -->
                       <div class="c-plan__card-textWrap">
                         <h3 class="c-plan__card-copy">ドレスコードなしの <br>
@@ -1161,7 +1164,7 @@
                         </div><!-- /.c-planner__bottom-wrap -->
   
                         <div class="c-small__container">
-                          <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
+                          <div class="c-small__image"><img src="./assets/img/planner-1.jpg" alt="プラン別人気レポートの人物画像" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                           <div class="c-small__text-wrap">
                             <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                             <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1203,8 +1206,8 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                            <img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                            <img src="./assets/img/planner-2.jpg" alt="" loading="lazy" width="158" height="160" ></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">鈴木 直子</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">株式会社mirage</p><!-- /.p-small__comp -->
                        </div><!-- /.p-small__container -->
@@ -1254,8 +1257,8 @@
                         <div class="c-reccomendation__card-gallery">
                           <p class="c-reccomendation__garrely-title">Photo Garally</p><!-- / -->
                           <div class="c-reccomendation__gallery-list">
-                            <img src="./assets/img/card-4.jpg" alt="" class="c-reccomend__gallery-image">
-                            <img src="./assets/img/rank-10.jpg" alt="" class="c-reccomend__gallery-image">
+                            <img src="./assets/img/card-4.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="260" height="260" >
+                            <img src="./assets/img/rank-10.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="159" height="111" >
                           </div><!-- / -->
                         </div><!-- / -->
                         </div>
@@ -1270,8 +1273,8 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
-                            <img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
+                            <img src="./assets/img/planner-1.jpg" alt="" loading="lazy" width="68" height="65" ></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">加藤 美玲</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">株式会社Pwedding</p><!-- /.p-small__comp -->
                        </div><!-- /.p-small__container -->
@@ -1320,8 +1323,8 @@
                         <div class="c-reccomendation__card-gallery">
                           <p class="c-reccomendation__garrely-title">Photo Garally</p><!-- / -->
                           <div class="c-reccomendation__gallery-list">
-                            <img src="./assets/img/rank-5.jpg" alt="" class="c-reccomend__gallery-image">
-                            <img src="./assets/img/rank-8.jpg" alt="" class="c-reccomend__gallery-image">
+                            <img src="./assets/img/rank-5.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="159" height="111" >
+                            <img src="./assets/img/rank-8.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="159" height="111" >
                           </div><!-- / -->
                         </div><!-- / -->
                         </div>
@@ -1336,7 +1339,7 @@
                         <div class="c-reccomendation__card-top">
                           <div class="c-reccomendation__card-left">
                             <div class="c-reccomendation__image">
-                              <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                              <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12"></div><!-- /.c-plnner__icon -->
                               <img src="./assets/img/rank-3.jpg" alt=""></div><!-- /.p-small__image -->
                               <p class="c-reccomendation__name">尾崎 舞</p><!-- /.p-small__name -->
                               <p class="c-reccomendation__comp">hoihoi produce</p><!-- /.p-small__comp -->
@@ -1387,8 +1390,8 @@
                           <div class="c-reccomendation__card-gallery">
                             <p class="c-reccomendation__garrely-title">Photo Garally</p><!-- / -->
                             <div class="c-reccomendation__gallery-list">
-                              <img src="./assets/img/rank-6.jpg" alt="" class="c-reccomend__gallery-image">
-                              <img src="./assets/img/rank-9.jpg" alt="" class="c-reccomend__gallery-image">
+                              <img src="./assets/img/rank-6.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="159" height="111" >
+                              <img src="./assets/img/rank-9.jpg" alt="人気プランナーのカード画像" class="c-reccomend__gallery-image" loading="lazy" width="159" height="111" >
                             </div><!-- / -->
                           </div><!-- / -->
                           </div>
@@ -1414,7 +1417,7 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                             <img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">酒井 菜々子</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">株式会社mirage</p><!-- /.p-small__comp -->
@@ -1474,7 +1477,7 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                             <img src="./assets/img/planner-1.jpg" alt=""></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">加藤 美玲</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">株式会社Pwedding</p><!-- /.p-small__comp -->
@@ -1534,7 +1537,7 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                             <img src="./assets/img/rank-3.jpg" alt=""></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">尾崎 舞</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">hoihoi produce</p><!-- /.p-small__comp -->
@@ -1594,7 +1597,7 @@
                       <div class="c-reccomendation__card-top">
                         <div class="c-reccomendation__card-left">
                           <div class="c-reccomendation__image">
-                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" alt=""></div><!-- /.c-plnner__icon -->
+                            <div class="c-report__icon --p-card"><img src="./assets/img/hart.svg" aria-hidden="true" alt="おすすめのアイコン画像" loading="lazy" width="13" height="12" ></div><!-- /.c-plnner__icon -->
                             <img src="./assets/img/planner-5.jpg" alt=""></div><!-- /.p-small__image -->
                             <p class="c-reccomendation__name">鈴木 直子</p><!-- /.p-small__name -->
                             <p class="c-reccomendation__comp">株式会社mirage</p><!-- /.p-small__comp -->
@@ -1728,7 +1731,7 @@
                     <div class="c-voice__wide">
                       <div class="c-voice__wide-copy"><p class="c-voice__copy-text">New</p></div><!-- /.c-voice__copy -->
                         <div class="c-voice__wide-container">
-                      <div class="c-voice__wide-image"><img src="./assets/img/photo-9-1.jpg" alt=""></div><!-- / -->
+                      <div class="c-voice__wide-image"><img src="./assets/img/photo-9-1.jpg" alt="ボイスのカード画像" loading="lazy" width="125" height="144" ></div><!-- / -->
                          <div class="c-voice__wide-text-wrap">
                       <div class="c-voice__wide-top">
                         <div class="c-voice__wide-left">
@@ -1741,7 +1744,7 @@
           
                         <div class="c-voice__wide-right">
                         <div class="c-voice__wide-l"> <div class="c-small__container">
-                                    <div class="c-small__image"><img src="./assets/img/planner-5.jpg" alt=""></div><!-- /.p-small__image -->
+                                    <div class="c-small__image"><img src="./assets/img/planner-5.jpg" alt="ボイスのカード画像" loading="lazy" width="235" height="235" ></div><!-- /.p-small__image -->
                                     <div class="c-small__text-wrap">
                                       <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                                       <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1769,7 +1772,7 @@
                     <div class="c-voice__wide">
                       <div class="c-voice__wide-copy"><p class="c-voice__copy-text">New</p></div><!-- /.c-voice__copy -->
                         <div class="c-voice__wide-container">
-                      <div class="c-voice__wide-image"><img src="./assets/img/photo-1.jpg" alt=""></div><!-- / -->
+                      <div class="c-voice__wide-image"><img src="./assets/img/photo-1.jpg" alt="ボイスのカード画像" loading="lazy" width="260" height="260" ></div><!-- / -->
                          <div class="c-voice__wide-text-wrap">
                       <div class="c-voice__wide-top">
                         <div class="c-voice__wide-left">
@@ -1782,7 +1785,7 @@
           
                         <div class="c-voice__wide-right">
                         <div class="c-voice__wide-l"> <div class="c-small__container">
-                                    <div class="c-small__image"><img src="./assets/img/planner-6.jpg" alt=""></div><!-- /.p-small__image -->
+                                    <div class="c-small__image"><img src="./assets/img/planner-6.jpg" alt="ボイスのカード画像" loading="lazy" width="235" height="235" ></div><!-- /.p-small__image -->
                                     <div class="c-small__text-wrap">
                                       <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                                       <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1810,7 +1813,7 @@
                     <div class="c-voice__wide">
                       <div class="c-voice__wide-copy"><p class="c-voice__copy-text">New</p></div><!-- /.c-voice__copy -->
                         <div class="c-voice__wide-container">
-                      <div class="c-voice__wide-image"><img src="./assets/img/photo-9-1.jpg" alt=""></div><!-- / -->
+                      <div class="c-voice__wide-image"><img src="./assets/img/photo-9-1.jpg" alt="ボイスのカード画像" loading="lazy" width="125" height="144" ></div><!-- / -->
                          <div class="c-voice__wide-text-wrap">
                       <div class="c-voice__wide-top">
                         <div class="c-voice__wide-left">
@@ -1823,7 +1826,7 @@
           
                         <div class="c-voice__wide-right">
                         <div class="c-voice__wide-l"> <div class="c-small__container">
-                                    <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt=""></div><!-- /.p-small__image -->
+                                    <div class="c-small__image"><img src="./assets/img/planner-2.jpg" alt="ボイスのカード画像" loading="lazy" width="158" height="160" ></div><!-- /.p-small__image -->
                                     <div class="c-small__text-wrap">
                                       <p class="c-small__job">担当プランナー</p><!-- /.p-small-job -->
                                       <p class="c-small__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1866,7 +1869,7 @@
               
                       <div class="c-voice__container">
                         <p class="c-voice__flag"><span>No.</span>01</p><!-- /.c-voice__flag -->
-                        <div class="c-voice__image"><img src="./assets/img/planner-7.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-voice__image"><img src="./assets/img/planner-7.jpg" alt="プランナー満足度のカード画像" loading="lazy" width="136" height="157" ></div><!-- /.p-small__image -->
                         <div class="c-voice__text-wrap">
                           <p class="c-voice__comp">株式会社p-wedding</p><!-- /.p-small__comp -->
                           <p class="c-voice__name">佐藤 理恵</p><!-- /.p-small__name -->
@@ -1888,7 +1891,7 @@
               
                       <div class="c-voice__container">
                         <p class="c-voice__flag"><span>No.</span>02</p><!-- /.c-voice__flag -->
-                        <div class="c-voice__image"><img src="./assets/img/planner-5.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-voice__image"><img src="./assets/img/planner-5.jpg" alt="プランナー満足度のカード画像" loading="lazy" width="235" height="235" ></div><!-- /.p-small__image -->
                         <div class="c-voice__text-wrap">
                           <p class="c-voice__comp">株式会社P-Wedding</p><!-- /.p-small__comp -->
                           <p class="c-voice__name">加藤 美玲</p><!-- /.p-small__name -->
@@ -1913,7 +1916,7 @@
               
                       <div class="c-voice__container">
                         <p class="c-voice__flag"><span>No.</span>03</p><!-- /.c-voice__flag -->
-                        <div class="c-voice__image"><img src="./assets/img/planner-6.jpg" alt=""></div><!-- /.p-small__image -->
+                        <div class="c-voice__image"><img src="./assets/img/planner-6.jpg" alt="プランナー満足度のカード画像" loading="lazy" width="235" height="235" ></div><!-- /.p-small__image -->
                         <div class="c-voice__text-wrap">
                           <p class="c-voice__comp">株式会社p-wedding</p><!-- /.p-small__comp -->
                           <p class="c-voice__name">鈴木  直子</p><!-- /.p-small__name -->
@@ -1960,14 +1963,14 @@
         <h2 class="c-heading-l1"><span> Instagram</span><span class="c-head__ja">インスタグラム</span></h2><!-- /.c-heading-l1 -->
         
         <div class="l-instagram__gallery">
-          <div class="p-instgram__item"><img src="./assets/img/photo-4.jpg" alt=""></div><!-- /.p-imstgram__item -->
-          <div class="p-instgram__item"><img src="./assets/img/card-1.jpg" alt=""></div><!-- /.p-imstgram__item -->
-           <div class="p-instgram__item"><img src="./assets/img/card-2.jpg" alt=""></div><!-- /.p-imstgram__item -->
-           <div class="p-instgram__item"><img src="./assets/img/card-3.jpg" alt=""></div><!-- /.p-imstgram__item -->
-           <div class="p-instgram__item"><img src="./assets/img/photo-2.jpg" alt=""></div><!-- /.p-imstgram__item -->
-           <div class="p-instgram__item"><img src="./assets/img/photo-1.jpg" alt=""></div><!-- /.p-imstgram__item -->
-            <div class="p-instgram__item"><img src="./assets/img/card-5.jpg" alt=""></div><!-- /.p-imstgram__item -->
-         <div class="p-instgram__item"><img src="./assets/img/card-4.jpg" alt=""></div><!-- /.p-imstgram__item -->
+          <div class="p-instgram__item"><img src="./assets/img/photo-4.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+          <div class="p-instgram__item"><img src="./assets/img/card-1.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+           <div class="p-instgram__item"><img src="./assets/img/card-2.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+           <div class="p-instgram__item"><img src="./assets/img/card-3.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+           <div class="p-instgram__item"><img src="./assets/img/photo-2.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+           <div class="p-instgram__item"><img src="./assets/img/photo-1.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+            <div class="p-instgram__item"><img src="./assets/img/card-5.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
+         <div class="p-instgram__item"><img src="./assets/img/card-4.jpg" alt="インスタグラムの画像" loading="lazy" width="260" height="260" ></div><!-- /.p-imstgram__item -->
         </div><!-- /.l-instagram__gallery -->
     
       </div>
@@ -1980,7 +1983,7 @@
           <div class="l-footer__list">
           <div class="p-footer__logo">
             <a href="#top">
-            <img src="./assets/img/logo.svg" alt="">
+            <img src="./assets/img/logo.svg" alt="ロゴ画像" loading="lazy" width="229" height="119" >
           </a>
           </div><!-- /.p-footer__logo -->
           <ul class="p-footer__nav">
@@ -1997,19 +2000,19 @@
         <div class="p-footer__follow">
           <p class="p-footer__follow-text">Follow Me </p><!-- /.p-footer__point -->
           <ul class="p-footer__sns-nav">
-            <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
-            <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
-            <li><a href=""><i class="fa-brands fa-square-facebook"></i></a></li>
-            <li><a href=""><i class="fa-brands fa-line"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-line"></i></a></li>
           </ul><!-- /.p-footer__sns-nav -->
         </div><!-- /.p-footer__follow -->
         </div>
 
         <div class="p-footer__bottom">
           <ul class="p-footer__policy">
-            <li><a href="">運営会社</a></li>
-            <li><a href="">プライバシーポリシー</a></li>
-            <li><a href="">利用規約</a></li>
+            <li><a href="#">運営会社</a></li>
+            <li><a href="#">プライバシーポリシー</a></li>
+            <li><a href="#">利用規約</a></li>
           </ul><!-- /.p-footer__policy -->
         </div><!-- /.p-footer__bottom -->
       </div><!-- /.l-inner -->
@@ -2024,7 +2027,8 @@
     <script src="./assets/js/lib/swiper-bundle.min.js"></script>
     <script type="module" src="./assets/js/main.js?ver1.0"></script>
     <script type="module" src="./assets/js/swiper.js"></script>
-  </body>
+    <script type="module" src="./assets/js/modal.js"></script>
+    <script type="module" src="./assets/js/gsap.js"></script>
 </html>
 
 
