@@ -17,7 +17,7 @@
     z-index: 421;
     opacity: 0;
     visibility: hidden;
-    z-index: -3;
+    z-index: $z-hidden-deep;
     @include mq(sp) {
      max-height: unset;
      width: 80%;
@@ -27,7 +27,7 @@
     &.is-show {
       opacity: 1;
     visibility: visible;
-    z-index: 421;
+    z-index: $z-modal;
     }
   }
   .p-plan__modal-container {
@@ -124,10 +124,10 @@
   top: 50%;
   left: 50%;
   translate: -50% -50%;
-  z-index: 421;
+  z-index: $z-modal;
   opacity: 0;
   visibility: hidden;
-  z-index: -3;
+  z-index: $z-hidden-deep;
 
   @include mq(sp) {
     width: 80%;
@@ -136,7 +136,7 @@
   &.is-show {
     opacity: 1;
   visibility: visible;
-  z-index: 421;
+  z-index: $z-modal;
   }
 }
 .p-area__modal-container {

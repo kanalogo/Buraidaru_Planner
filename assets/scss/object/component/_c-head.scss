@@ -10,7 +10,7 @@
     position: relative;
     display: inline-block;
     padding-left: 18px;
-    z-index: 3;
+    z-index: $z-base;
     overflow-y: hidden;
 
     span {
@@ -72,7 +72,7 @@
         position: absolute;
         top: 5px;
         left: 0;
-        z-index: -1;
+        z-index: $z-hidden;
         opacity: 0;
 
         @include mq(sp) {
@@ -197,7 +197,7 @@
     line-height: 1;
     position: relative;
     display: inline-block;
-    z-index: 3;
+    z-index: $z-base;
 
     &::before {
         content: '';
@@ -207,7 +207,7 @@
         top: 50%;
         translate: 0 -50%;
         left: -16px;
-        z-index: -1;
+        z-index: $z-hidden;
     }
 
     &.--orange {

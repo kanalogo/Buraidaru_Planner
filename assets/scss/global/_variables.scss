@@ -23,9 +23,18 @@ $sm-breakpoint: 500; // small版ブレイクポイント
 
 
 //z-index
-$z-header: 100;
+$z-header: 122;
 $z-drawerIcon: 102;
 $z-drawer: 101;
+$z-base: 3;
+$z-base2: 2;
+$z-hidden: -1;
+$z-hidden-high: -2;
+$z-hidden-deep: -3;
+$z-swiper-btn: 80;
+$z-swiper-before: 100;
+$z-swiper-after: 111;
+$z-modal: 421;
 
 //===========================================
 //   カラー

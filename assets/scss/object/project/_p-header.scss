@@ -3,12 +3,11 @@
 //ヘッダー ========================
 .p-header {
   position: fixed;
-  z-index: $z-header;
   top: 0;
   right: 0;
   width: fit-content;
   height: auto;
-  z-index: 122;
+  z-index: $z-header;
   translate: 100%;
 
   &.is-active {

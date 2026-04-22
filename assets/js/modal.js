@@ -1,7 +1,5 @@
-
-
-  // ハンバーガーメニュー
-document.addEventListener("DOMContentLoaded", () => {
+ // ハンバーガーメニュー
+ function DrawerMenu() {
     //定義
     const drawerIcon = document.querySelector('.p-drawer__icon');
     const bg = document.querySelector('.p-main-bg');
@@ -13,6 +11,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const breakpoint = 768;
     let isMenuOpen = false;
     let isMenuOpenAtBreakpoint = false;
+
+   
   
     //メニューを開くアニメーション
     const openMenu = () => {
@@ -93,11 +93,16 @@ document.addEventListener("DOMContentLoaded", () => {
         linkScroll(targetItem);
       });
     });
-  });
+  };
   
   
-  document.addEventListener("DOMContentLoaded", function () {
+  
+ 
+
+    function smoothScroll() {
     const links = document.querySelectorAll('a[href^="#"]');
+    if (links.length > 0) {
+     
     links.forEach((item) => {
       item.addEventListener("click", (event) => {
         event.preventDefault();
@@ -115,17 +120,21 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       });
     });
-  });
+  };
+};
+ 
   
   
   // ハンバーガーメニュー
-  document.addEventListener("DOMContentLoaded", () => {
+
     //定義
+    function toggleMenu() {
     const modalBtn1 = document.querySelector('.js-plan-btn div a');
     const bg = document.querySelector('.p-main-bg');
     const modalArea1 = document.querySelector('.p-plan__modal');
     const body = document.querySelector('body');
-  
+
+      if (modalBtn1 && bg && modalArea1) {
     modalBtn1.addEventListener('click',(el) => {
       el.preventDefault();
       modalArea1.classList.add("is-show");
@@ -139,30 +148,21 @@ document.addEventListener("DOMContentLoaded", () => {
       bg.classList.remove("is-active");
       body.style.overflow = "auto";
     });
-  
-     //メニュー外クリック処理
-    //  const clickOuter2 = (event) => {
-    //   if (modalArea1.classList.contains("js-show")) {
-    //     modalArea1.classList.remove("is-show");
-    //   bg.classList.remove("is-active");
-    //   } 
-    // }
-  
-     //メニュー外クリック時
-     
-    
-  
-  
-  });
+    };
+  };
+
   
   // ハンバーガーメニュー
-  document.addEventListener("DOMContentLoaded",() => {
+
     //定義
+    function toggleMenu2() {
     const modalBtn2 = document.querySelector('.js-area-btn div a');
     const bg = document.querySelector('.p-main-bg');
     const modalArea2 = document.querySelector('.p-area__modal');
     const body = document.querySelector('body');
-  
+
+
+      if (modalBtn2 && bg && modalArea2) {
     modalBtn2.addEventListener('click', (el) => {
       el.preventDefault();
       modalArea2.classList.add("is-show");
@@ -175,20 +175,16 @@ document.addEventListener("DOMContentLoaded", () => {
       bg.classList.remove("is-active");
       body.style.overflow = "auto";
     })
-  
-  
-     //メニュー外クリック処理
-    //  const clickOuter2 = (event) => {
-    //   if (modalArea1.classList.contains("js-show")) {
-    //     modalArea1.classList.remove("is-show");
-    //   bg.classList.remove("is-active");
-    //   } 
-    // }
-  
-     //メニュー外クリック時
-     
-    
-  
-  
+    };
+  };
+
+
+//読み込んだ時に実行する関数
+  document.addEventListener("DOMContentLoaded", () => {
+    DrawerMenu();
+    toggleMenu();
+    toggleMenu2();
+    smoothScroll();
   });
+ 
   

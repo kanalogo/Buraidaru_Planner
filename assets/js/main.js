@@ -16,21 +16,15 @@ const switchViewport = (maxWidth) => {
 addEventListener("resize", () => switchViewport(375));
 switchViewport(375);
 
-
-
-
-
-
-
-
-                  //キャッチコピーの出現アニメーション
-document.addEventListener("DOMContentLoaded", () => {
+ //キャッチコピーの出現アニメーション
+ function animateText() {
   
   const mainImage = document.querySelector(".p-mv");
   const mainCatch = document.querySelector(".p-mv__container");
   const mainNavi = document.querySelector(".p-header");
   const mainBtn = document.querySelector(".c-mv__button-wrap");
 
+  if (mainImage && mainCatch && mainNavi && mainBtn) {
   mainImage.classList.add('is-active');
  
   setTimeout(() => {
@@ -42,9 +36,13 @@ document.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     mainBtn.classList.add('is-active');
   }, 1500);
-  
-});
 
+};
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  animateText();
+});
   // スクロールイベントを監視してTo Topボタンを制御
   window.addEventListener("scroll", function () {
     let toTopButton = document.querySelector(".p-header");
@@ -58,6 +56,8 @@ document.addEventListener("DOMContentLoaded", () => {
       toTopButton.classList.remove("js-active");
     }
   });
+
+ 
   
   
 

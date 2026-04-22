@@ -1,6 +1,19 @@
  //1文字ずつ表示
  window.addEventListener("load", function () {
     gsap.registerPlugin(ScrollTrigger);
+    animateText();
+    animateUnderText();
+    animateUnderText2();
+    animateUnderBtn();
+    animateUnderBtnWrap();
+    animateSlideShowImage();
+    animateSlideShowImage2();
+ });
+
+
+//  スクロールするアニメーションを関数化
+
+    function animateText() {
     const slideUpText = document.querySelectorAll('.animated__slideShow');
     const slideUpText2 = document.querySelectorAll('.animated__slideUp');
     new SplitType(slideUpText);
@@ -19,6 +32,7 @@
       });
     });
   
+  
     //1文字ずつ表示
     
     new SplitType(slideUpText2);
@@ -36,8 +50,10 @@
         }
       });
     });
+  };
   
      //見出しの文字が下から出現
+     function animateUnderText() {
      const underTextItems = document.querySelectorAll('.c-heading-l1');
      underTextItems.forEach(item => {
        ScrollTrigger.create({
@@ -49,9 +65,11 @@
          }
        });
      });
-    });
+    };
+  
   
       //見出しの文字が下から出現
+      function animateUnderText2() {
       const underTextItems2 = document.querySelectorAll('.c-heading-l2');
       underTextItems2.forEach(item => {
         ScrollTrigger.create({
@@ -63,8 +81,10 @@
           }
         });
       });
+    };
   
        //見出しの文字が下から出現
+       function animateUnderBtn() {
        const underBtnItems = document.querySelectorAll('.c-main__btn');
        underBtnItems.forEach(item => {
          ScrollTrigger.create({
@@ -76,8 +96,10 @@
            }
          });
        });
+      };
   
         //見出しの文字が下から出現
+        function animateUnderBtnWrap() {
         const underBtnWrap = document.querySelector('.p-best-planner__btn-wrap');
         
           ScrollTrigger.create({
@@ -88,7 +110,9 @@
               underBtnWrap.classList.add("is-active");
             }
           });
+        };
   
+        function animateSlideShowImage() {
           const slideShowImage1 = document.querySelectorAll('.c-reccomend__item');
   
           slideShowImage1.forEach((item, index) => {
@@ -105,7 +129,9 @@
             });
           
            });
+          };
   
+          function animateSlideShowImage2() {
            const slideShowImage2 = document.querySelectorAll('.p-instgram__item');
   
            slideShowImage2.forEach((item, index) => {
@@ -120,5 +146,7 @@
                },
              
              });
+          
            
             });
+          };
